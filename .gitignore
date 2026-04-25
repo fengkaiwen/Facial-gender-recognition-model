@@ -1,0 +1,34 @@
+# 数据目录（不上传 GitHub）
+man/
+woman/
+
+# 模型权重（太大，不上传）
+*.pth
+*.keras
+*.tflite
+
+# 中间产物
+*.onnx
+*.onnx.data
+gender_classifier_savedmodel/
+
+# 日志
+logs/
+logs_torch/
+logs_finetune_torch/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
